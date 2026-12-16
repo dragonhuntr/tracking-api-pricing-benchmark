@@ -43,15 +43,15 @@ High-volume US shippers using **OSM Worldwide** or **Pitney Bowes** print `92…
 
 ## 3. Exact Monthly Unit Costs (1,000 to 15,000 USPS Shipments/Month)
 
-Every figure below is computed from published pricing (AfterShip, Ship24, EasyPost, Shippo verified November 21, 2026; WhereParcel and lastscanned verified December 15, 2026):
+Every figure below is computed from published pricing (AfterShip, Ship24, Shippo verified November 21, 2026; WhereParcel and lastscanned verified December 15, 2026):
 
-| Monthly USPS Volume | **lastscanned** (free re-polls & webhooks) | EasyPost ($0.01–$0.03) | Shippo ($0.02 Starter) | Ship24 (Tracking API) | WhereParcel (request-metered) | AfterShip (Premium API) |
-|---|---:|---:|---:|---:|---:|---:|
-| **1,000 / mo** | **$19.99** ($0.0200/ea · Pro) | $10–$30 | $20.00 | $39.00 | $0 (1k reqs) / $99 polling* | $118 ($99 annual) |
-| **2,500 / mo** | **$42.49** ($0.0170/ea · Pro) | $25–$75 | $50.00 | $106.50 | $49 (push) / $650 polling* | Higher Premium tier |
-| **5,000 / mo** | **$79.99** ($0.0160/ea · Pro) | $50–$150 | Custom | $219.00 | $49 (push) / $650 polling* | Custom (>5k) |
-| **10,000 / mo** | **$99.99** ($0.0100/ea · Growth) | $100–$300 | Custom | $444.00* | $49 (push) / $650 polling* | Custom |
-| **15,000 / mo** | **$99.99** ($0.0067/ea · Growth) | $150–$450 | Custom | $669.00* | $99 (push) / $650 polling* | Custom |
+| Monthly USPS Volume | **lastscanned** (free re-polls & webhooks) | Shippo ($0.02 Starter) | Ship24 (Tracking API) | WhereParcel (request-metered) | AfterShip (Premium API) |
+|---|---:|---:|---:|---:|---:|
+| **1,000 / mo** | **$19.99** ($0.0200/ea · Pro) | $20.00 | $39.00 | $0 (1k reqs) / $99 polling* | $118 ($99 annual) |
+| **2,500 / mo** | **$42.49** ($0.0170/ea · Pro) | $50.00 | $106.50 | $49 (push) / $650 polling* | Higher Premium tier |
+| **5,000 / mo** | **$79.99** ($0.0160/ea · Pro) | Custom | $219.00 | $49 (push) / $650 polling* | Custom (>5k) |
+| **10,000 / mo** | **$99.99** ($0.0100/ea · Growth) | Custom | $444.00* | $49 (push) / $650 polling* | Custom |
+| **15,000 / mo** | **$99.99** ($0.0067/ea · Growth) | Custom | $669.00* | $99 (push) / $650 polling* | Custom |
 
 **Key footnotes (kept honest):**
 - **lastscanned** Pro Annual is **$199.99/yr ($16.67/mo = $0.0167/shipment)** for 12,000 unique numbers. Free tier is 5 numbers/day + 1 keyless lookup/day, and keyless HTTP 402 Stripe MPP costs **$0.50 for 25 numbers ($0.02/ea)** with no account. Growth ($99.99/mo for 15,000, $0.014/extra) beats Pro starting at 6,334 unique numbers/month.

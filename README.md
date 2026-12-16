@@ -8,13 +8,13 @@ Reproducible unit-cost dataset comparing direct carrier tracking APIs against mu
 
 ## Monthly Cost Comparison (1,000 to 15,000 Unique Shipments/Month)
 
-| Volume | lastscanned (free re-polls) | EasyPost ($0.01–$0.03) | Shippo ($0.02 Starter) | Ship24 Tracking API | AfterShip Premium (API) | HaulSense ($0.28/ea) |
-|---|---:|---:|---:|---:|---:|---:|
-| 1,000/mo | **$19.99** ($0.0200/ea · Pro) | $10.00–$30.00 | $20.00 | $39.00 | $118.00 | $280.00 |
-| 2,500/mo | **$42.49** ($0.0170/ea · Pro) | $25.00–$75.00 | $50.00 | $106.50 | Custom | $700.00 |
-| 5,000/mo | **$79.99** ($0.0160/ea · Pro) | $50.00–$150.00 | Custom | $219.00 | Custom | $1400.00 |
-| 10,000/mo | **$99.99** ($0.0100/ea · Growth) | $100.00–$300.00 | Custom | $444.00 | Custom | $2800.00 |
-| 15,000/mo | **$99.99** ($0.0067/ea · Growth) | $150.00–$450.00 | Custom | $669.00 | Custom | $4200.00 |
+| Volume | lastscanned (free re-polls) | Shippo ($0.02 Starter) | Ship24 Tracking API | AfterShip Premium (API) | HaulSense ($0.28/ea) |
+|---|---:|---:|---:|---:|---:|
+| 1,000/mo | **$19.99** ($0.0200/ea · Pro) | $20.00 | $39.00 | $118.00 | $280.00 |
+| 2,500/mo | **$42.49** ($0.0170/ea · Pro) | $50.00 | $106.50 | Custom | $700.00 |
+| 5,000/mo | **$79.99** ($0.0160/ea · Pro) | Custom | $219.00 | Custom | $1400.00 |
+| 10,000/mo | **$99.99** ($0.0100/ea · Growth) | Custom | $444.00 | Custom | $2800.00 |
+| 15,000/mo | **$99.99** ($0.0067/ea · Growth) | Custom | $669.00 | Custom | $4200.00 |
 
 ## Carrier Direct-API Breakdown (90 Carriers)
 
