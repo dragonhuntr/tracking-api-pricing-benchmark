@@ -1,0 +1,91 @@
+code,name,region,direct_api_access,direct_api_name,direct_api_cost,lastscanned_1k_usd,lastscanned_15k_usd,pricing_url
+usps,USPS,US,open_shipper_only,USPS Tracking API v3r2,$0 for authorized shippers using their own Mailer ID (MID); commercial recipient-side data contracts cited from $599/mo,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/usps
+ups,UPS,US,open_shipper_only,UPS Tracking API (v1),$0 via UPS Developer Portal with a UPS shipper account,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/ups
+fedex,FedEx,US,open_shipper_only,FedEx Track API,$0 for standard polling (30 numbers/req); paid commercial visibility tiers for automated webhooks (Advanced Integrated Visibility),19.99,99.99,https://lastscanned.com/cheapest-tracking-api/fedex
+dhl,DHL,Global,open_shipper_only,DHL Shipment Tracking - Unified API,"$0 starter key, throttled to 250 calls/day",19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dhl
+dhlecommerce,DHL eCommerce,US,contract_gated,DHL eCommerce Solutions API,Contract-gated to commercial DHL eCommerce shippers,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dhlecommerce
+amazon,Amazon Logistics,US,contract_gated,Amazon Selling Partner API (SP-API),Requires Amazon Seller Central account + SP-API / LWA / IAM approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/amazon
+ontrac,OnTrac,US,contract_gated,OnTrac Shipper API,Shipper-contract gated (formerly LaserShip + OnTrac),19.99,99.99,https://lastscanned.com/cheapest-tracking-api/ontrac
+uniuni,UniUni,US,no_public_api,UniUni Commercial Shipper API,Commercial merchant contract only; no open self-serve developer portal,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/uniuni
+gofo,GOFO,US,no_public_api,GOFO Express Commercial Integration,Shipper contract only; no public self-serve API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/gofo
+speedx,SpeedX,US,no_public_api,SpeedX Merchant Integration,Commercial shipper onboarding only; no self-serve API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/speedx
+veho,Veho,US,contract_gated,Veho Shipper API,Enterprise DTC shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/veho
+bettertrucks,Better Trucks,US,contract_gated,Better Trucks Shipper API,Commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/bettertrucks
+axlehire,AxleHire,US,contract_gated,Jitsu (AxleHire) Shipper API,Commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/axlehire
+cdl,CDL Last Mile,US,no_public_api,CDL Last Mile Shipper Integration,Commercial shipper integration only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/cdl
+speedee,Spee-Dee,US,no_public_api,Spee-Dee Delivery,No public JSON REST tracking API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/speedee
+tforce,TForce Final Mile,US,contract_gated,TForce Logistics / Final Mile API,Commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/tforce
+glsus,GLS US,US,contract_gated,GLS US (GSO) Web Services,GLS US shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/glsus
+cirro,Cirro,US,no_public_api,CIRRO E-Commerce / Parcel,Commercial shipper integration only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/cirro
+osm,OSM Worldwide,US,contract_gated,OSM Worldwide Shipper Portal,Commercial consolidator contract only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/osm
+pitneybowes,Pitney Bowes,US,contract_gated,Pitney Bowes Shipping / Tracking API,Commercial ShipAccel / enterprise Pitney Bowes contract,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/pitneybowes
+canadapost,Canada Post,Canada,open_shipper_only,Canada Post Tracking Web Service,$0 via Canada Post Developer Program (Basic auth),19.99,99.99,https://lastscanned.com/cheapest-tracking-api/canadapost
+purolator,Purolator,Canada,open_shipper_only,Purolator E-Ship Web Services (SOAP),Requires Purolator commercial account & SOAP credentials,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/purolator
+intelcom,Intelcom,Canada,no_public_api,Intelcom / Dragonfly Shipper API,Enterprise shipper contract only; no self-serve API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/intelcom
+chitchats,Chit Chats,Canada,contract_gated,Chit Chats Shipper API,Account-scoped to your own Chit Chats shipments,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/chitchats
+canpar,Canpar Express,Canada,contract_gated,Canpar Express Web Services,Canpar business account credentials required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/canpar
+loomis,Loomis Express,Canada,contract_gated,Loomis Express Web Services,Loomis Express commercial account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/loomis
+stallionexpress,Stallion Express,Canada,contract_gated,Stallion Express API,Merchant-account scoped,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/stallionexpress
+straightship,Straightship,Canada,no_public_api,Straightship Commercial Portal,Commercial shipper contract only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/straightship
+auspost,Australia Post,APAC,open_shipper_only,Australia Post Shipping & Tracking API,Requires Australia Post Business Credit / MyPost Business approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/auspost
+sendle,Sendle,APAC,open_shipper_only,Sendle API,Requires Sendle merchant account for API credentials,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/sendle
+couriersplease,CouriersPlease,APAC,contract_gated,CouriersPlease API,Australian commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/couriersplease
+teamglobalexpress,Team Global Express,APAC,contract_gated,Team Global Express (MyToll) API,Commercial MyToll account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/teamglobalexpress
+nzpost,NZ Post,APAC,open_shipper_only,NZ Post ParcelTrack API,NZ Post Developer Portal OAuth + account approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/nzpost
+dragonfly,Dragonfly Australia,APAC,no_public_api,Dragonfly Shipping Commercial API,Enterprise shipper onboarding only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dragonfly
+evri,Evri,UK,no_public_api,Evri Commercial Shipper API,Commercial UK retailer contract only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/evri
+dpduk,DPD UK,UK,contract_gated,DPD UK GeoSession API,UK commercial DPD shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dpduk
+dpdlocal,DPD Local,UK,contract_gated,DPD Local Commercial API,UK commercial DPD Local account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dpdlocal
+dpd,DPD,Europe,contract_gated,DPD Group Country APIs,Separate commercial accounts per European DPD entity,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dpd
+gls,GLS Group Europe,Europe,contract_gated,GLS Group Track & Trace API,Commercial GLS business contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/gls
+postnl,PostNL,Europe,contract_gated,PostNL Shipping Status API,PostNL business contract + API key approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/postnl
+laposte,La Poste / Colissimo,Europe,open_shipper_only,La Poste Okapi Suivi v2 API,Free developer key with strict rate limits; French commercial setup for Colissimo webhooks,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/laposte
+chronopost,Chronopost,Europe,contract_gated,Chronopost Tracking Web Service (SOAP),French Chronopost business account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/chronopost
+correos,Correos,Europe,contract_gated,Correos España Localizador API,Spanish business contract for commercial API access,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/correos
+inpost,InPost,Europe,open_shipper_only,InPost ShipX API,Free ShipX token for InPost merchants,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/inpost
+swisspost,Swiss Post,Europe,contract_gated,Swiss Post Barcode / Tracking API,Swiss Post business customer contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/swisspost
+postnord,PostNord,Europe,open_shipper_only,PostNord Developer Track & Trace API,Developer key with Nordic-only scope,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/postnord
+hermesde,Hermes Germany,Europe,contract_gated,Hermes Germany Business API,German commercial Hermes contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/hermesde
+brt,BRT (Bartolini),Europe,contract_gated,BRT (Bartolini) Web Services,Italian commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/brt
+posteitaliane,Poste Italiane,Europe,contract_gated,Poste Italiane Crono / Delivery API,Italian business contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/posteitaliane
+bpost,bpost,Europe,contract_gated,bpost Shipping Manager / Track API,Belgian bpost commercial contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/bpost
+austrianpost,Österreichische Post,Europe,contract_gated,Österreichische Post PLC API,Austrian business contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/austrianpost
+packeta,Packeta,Europe,contract_gated,Packeta (Zásilkovna) Merchant API,Merchant-account scoped,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/packeta
+seur,SEUR,Europe,contract_gated,SEUR Integration API,Spanish commercial SEUR account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/seur
+ctt,CTT Portugal,Europe,contract_gated,CTT Portugal / CTT Express API,Iberian commercial account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/ctt
+nacex,Nacex,Europe,contract_gated,Nacex (MyNacex) Web Services,Spanish/Portuguese commercial account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/nacex
+raben,Raben,Europe,contract_gated,myRaben EDI / API,European B2B freight account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/raben
+yunexpress,YunExpress,Cross-border,contract_gated,YunExpress Merchant OpenAPI,Chinese commercial merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/yunexpress
+yanwen,Yanwen,Cross-border,contract_gated,Yanwen Logistics Merchant API,Direct China merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/yanwen
+4px,4PX,Cross-border,contract_gated,4PX Open Platform API,4PX commercial seller account + app approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/4px
+cainiao,Cainiao,Cross-border,contract_gated,Cainiao / AliExpress Open Platform,Alibaba / AliExpress developer app approval required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/cainiao
+cne,CNE Express,Cross-border,contract_gated,CNE Express Merchant API,Direct CNE merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/cne
+sunyou,SunYou,Cross-border,contract_gated,SunYou Logistics Merchant API,Direct SunYou merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/sunyou
+sfexpress,SF Express,Cross-border,contract_gated,SF Express Open Platform (ODP),SF Express business account + Chinese enterprise verification,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/sfexpress
+wanbexpress,Wanb Express,Cross-border,contract_gated,Wanb Express Merchant API,Direct Wanb shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/wanbexpress
+jsexpress,JS Express,Cross-border,contract_gated,JS Express Merchant Portal,Commercial shipper account only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/jsexpress
+asendia,Asendia,Cross-border,contract_gated,Asendia e-PAQ API,Commercial Asendia shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/asendia
+landmark,Landmark Global,Cross-border,contract_gated,Landmark Global Mercury API,Commercial bpost / Landmark Global contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/landmark
+apc,APC Postal Logistics,Cross-border,contract_gated,APC Postal Logistics API,Commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/apc
+aramex,Aramex,MENA,contract_gated,Aramex Shipping & Tracking API,"Requires Aramex commercial account, PIN, entity & credentials in every call",19.99,99.99,https://lastscanned.com/cheapest-tracking-api/aramex
+estafeta,Estafeta,LATAM,contract_gated,Estafeta Mexico Tracking API,Mexican commercial Estafeta contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/estafeta
+paquetexpress,Paquetexpress,LATAM,contract_gated,Paquetexpress Commercial Web Services,Mexican commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/paquetexpress
+coordinadora,Coordinadora,LATAM,contract_gated,Coordinadora Mercantil API,Colombian business account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/coordinadora
+interrapidisimo,Inter Rapidísimo,LATAM,contract_gated,Inter Rapidísimo Business Integration,Colombian commercial contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/interrapidisimo
+spxbr,SPX Express Brazil,LATAM,no_public_api,SPX Express Brazil,Shopee / commercial merchant integration only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/spxbr
+oca,OCA,LATAM,contract_gated,OCA Argentina e-Pak API,Argentine commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/oca
+andreani,Andreani,LATAM,contract_gated,Andreani Developers API,Argentine commercial Andreani contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/andreani
+totalexpress,Total Express,LATAM,contract_gated,Total Express Brazil EDI / API,Brazilian commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/totalexpress
+yamato,Yamato Transport,APAC,contract_gated,Yamato Transport (Kuroneko) B2 API,Japanese corporate Yamato account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/yamato
+japanpost,Japan Post,APAC,no_public_api,Japan Post Web Tracking,No open self-serve JSON REST API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/japanpost
+sagawa,Sagawa Express,APAC,contract_gated,Sagawa Express Smart Club API,Japanese corporate shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/sagawa
+singpost,Singapore Post,APAC,contract_gated,SingPost Speedpost API,Singapore commercial account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/singpost
+koreapost,Korea Post,APAC,open_shipper_only,Korea Post Open API (data.go.kr),Requires Korean public data portal registration,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/koreapost
+cjlogistics,CJ Logistics,APAC,contract_gated,CJ Logistics Korea Business API,Korean commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/cjlogistics
+ninjavan,Ninja Van,APAC,contract_gated,Ninja Van Shipper API,Southeast Asia merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/ninjavan
+delhivery,Delhivery,APAC,contract_gated,Delhivery One Shipper API,Indian commercial shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/delhivery
+bluedart,Blue Dart,APAC,contract_gated,Blue Dart TrackDart API,Indian commercial Blue Dart account + license key,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/bluedart
+indiapost,India Post,APAC,no_public_api,India Post Web Portal,No open self-serve JSON tracking API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/indiapost
+kex,KEX Express Thailand,APAC,contract_gated,KEX Express (Kerry Express Thailand) API,Thai commercial merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/kex
+tcat,T-cat (Taiwan Pelican Express),APAC,contract_gated,T-cat Taiwan (黑貓宅急便) Business API,Taiwanese commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/tcat
+hongkongpost,Hongkong Post,APAC,no_public_api,Hongkong Post Mail Tracking,No open self-serve JSON REST API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/hongkongpost

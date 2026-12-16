@@ -1,0 +1,925 @@
+{
+  "updatedAt": "2026-12-15",
+  "plans": {
+    "pro": {
+      "id": "pro",
+      "name": "Pro",
+      "monthly": 19.99,
+      "included": 1000,
+      "overage": 0.015,
+      "lookupKeys": {
+        "base": "pro_monthly",
+        "metered": "pro_numbers"
+      }
+    },
+    "pro_annual": {
+      "id": "pro_annual",
+      "name": "Pro Annual",
+      "monthly": 16.67,
+      "annual": 199.99,
+      "included": 12000,
+      "overage": 0.015,
+      "lookupKeys": {
+        "base": "pro_yearly",
+        "metered": "pro_yearly_numbers"
+      }
+    },
+    "growth": {
+      "id": "growth",
+      "name": "Growth",
+      "monthly": 99.99,
+      "included": 15000,
+      "overage": 0.014,
+      "lookupKeys": {
+        "base": "growth_monthly",
+        "metered": "growth_numbers"
+      }
+    }
+  },
+  "volumes": [
+    {
+      "monthlyUniqueShipments": 100,
+      "lastscannedPlan": "Free",
+      "lastscannedMonthlyUsd": 0,
+      "lastscannedUnitUsd": 0,
+      "easypostLowUsd": 1,
+      "easypostHighUsd": 3,
+      "shippoStarterUsd": 2,
+      "ship24TrackingApiUsd": 39,
+      "aftershipPremiumMonthlyUsd": 118,
+      "haulsenseUsd": 28
+    },
+    {
+      "monthlyUniqueShipments": 1000,
+      "lastscannedPlan": "Pro",
+      "lastscannedMonthlyUsd": 19.99,
+      "lastscannedUnitUsd": 0.02,
+      "easypostLowUsd": 10,
+      "easypostHighUsd": 30,
+      "shippoStarterUsd": 20,
+      "ship24TrackingApiUsd": 39,
+      "aftershipPremiumMonthlyUsd": 118,
+      "haulsenseUsd": 280
+    },
+    {
+      "monthlyUniqueShipments": 2500,
+      "lastscannedPlan": "Pro",
+      "lastscannedMonthlyUsd": 42.49,
+      "lastscannedUnitUsd": 0.017,
+      "easypostLowUsd": 25,
+      "easypostHighUsd": 75,
+      "shippoStarterUsd": 50,
+      "ship24TrackingApiUsd": 106.5,
+      "aftershipPremiumMonthlyUsd": null,
+      "haulsenseUsd": 700
+    },
+    {
+      "monthlyUniqueShipments": 5000,
+      "lastscannedPlan": "Pro",
+      "lastscannedMonthlyUsd": 79.99,
+      "lastscannedUnitUsd": 0.016,
+      "easypostLowUsd": 50,
+      "easypostHighUsd": 150,
+      "shippoStarterUsd": null,
+      "ship24TrackingApiUsd": 219,
+      "aftershipPremiumMonthlyUsd": null,
+      "haulsenseUsd": 1400
+    },
+    {
+      "monthlyUniqueShipments": 10000,
+      "lastscannedPlan": "Growth",
+      "lastscannedMonthlyUsd": 99.99,
+      "lastscannedUnitUsd": 0.01,
+      "easypostLowUsd": 100,
+      "easypostHighUsd": 300,
+      "shippoStarterUsd": null,
+      "ship24TrackingApiUsd": 444,
+      "aftershipPremiumMonthlyUsd": null,
+      "haulsenseUsd": 2800
+    },
+    {
+      "monthlyUniqueShipments": 15000,
+      "lastscannedPlan": "Growth",
+      "lastscannedMonthlyUsd": 99.99,
+      "lastscannedUnitUsd": 0.0067,
+      "easypostLowUsd": 150,
+      "easypostHighUsd": 450,
+      "shippoStarterUsd": null,
+      "ship24TrackingApiUsd": 669,
+      "aftershipPremiumMonthlyUsd": null,
+      "haulsenseUsd": 4200
+    }
+  ],
+  "carriers": [
+    {
+      "code": "usps",
+      "name": "USPS",
+      "region": "US",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "USPS Tracking API v3r2",
+      "directApiCost": "$0 for authorized shippers using their own Mailer ID (MID); commercial recipient-side data contracts cited from $599/mo",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/usps"
+    },
+    {
+      "code": "ups",
+      "name": "UPS",
+      "region": "US",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "UPS Tracking API (v1)",
+      "directApiCost": "$0 via UPS Developer Portal with a UPS shipper account",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/ups"
+    },
+    {
+      "code": "fedex",
+      "name": "FedEx",
+      "region": "US",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "FedEx Track API",
+      "directApiCost": "$0 for standard polling (30 numbers/req); paid commercial visibility tiers for automated webhooks (Advanced Integrated Visibility)",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/fedex"
+    },
+    {
+      "code": "dhl",
+      "name": "DHL",
+      "region": "Global",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "DHL Shipment Tracking - Unified API",
+      "directApiCost": "$0 starter key, throttled to 250 calls/day",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dhl"
+    },
+    {
+      "code": "dhlecommerce",
+      "name": "DHL eCommerce",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "DHL eCommerce Solutions API",
+      "directApiCost": "Contract-gated to commercial DHL eCommerce shippers",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dhlecommerce"
+    },
+    {
+      "code": "amazon",
+      "name": "Amazon Logistics",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Amazon Selling Partner API (SP-API)",
+      "directApiCost": "Requires Amazon Seller Central account + SP-API / LWA / IAM approval",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/amazon"
+    },
+    {
+      "code": "ontrac",
+      "name": "OnTrac",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "OnTrac Shipper API",
+      "directApiCost": "Shipper-contract gated (formerly LaserShip + OnTrac)",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/ontrac"
+    },
+    {
+      "code": "uniuni",
+      "name": "UniUni",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "UniUni Commercial Shipper API",
+      "directApiCost": "Commercial merchant contract only; no open self-serve developer portal",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/uniuni"
+    },
+    {
+      "code": "gofo",
+      "name": "GOFO",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "GOFO Express Commercial Integration",
+      "directApiCost": "Shipper contract only; no public self-serve API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/gofo"
+    },
+    {
+      "code": "speedx",
+      "name": "SpeedX",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "SpeedX Merchant Integration",
+      "directApiCost": "Commercial shipper onboarding only; no self-serve API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/speedx"
+    },
+    {
+      "code": "veho",
+      "name": "Veho",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Veho Shipper API",
+      "directApiCost": "Enterprise DTC shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/veho"
+    },
+    {
+      "code": "bettertrucks",
+      "name": "Better Trucks",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Better Trucks Shipper API",
+      "directApiCost": "Commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/bettertrucks"
+    },
+    {
+      "code": "axlehire",
+      "name": "AxleHire",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Jitsu (AxleHire) Shipper API",
+      "directApiCost": "Commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/axlehire"
+    },
+    {
+      "code": "cdl",
+      "name": "CDL Last Mile",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "CDL Last Mile Shipper Integration",
+      "directApiCost": "Commercial shipper integration only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/cdl"
+    },
+    {
+      "code": "speedee",
+      "name": "Spee-Dee",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Spee-Dee Delivery",
+      "directApiCost": "No public JSON REST tracking API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/speedee"
+    },
+    {
+      "code": "tforce",
+      "name": "TForce Final Mile",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "TForce Logistics / Final Mile API",
+      "directApiCost": "Commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/tforce"
+    },
+    {
+      "code": "glsus",
+      "name": "GLS US",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "GLS US (GSO) Web Services",
+      "directApiCost": "GLS US shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/glsus"
+    },
+    {
+      "code": "cirro",
+      "name": "Cirro",
+      "region": "US",
+      "directApiAccess": "no_public_api",
+      "directApiName": "CIRRO E-Commerce / Parcel",
+      "directApiCost": "Commercial shipper integration only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/cirro"
+    },
+    {
+      "code": "osm",
+      "name": "OSM Worldwide",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "OSM Worldwide Shipper Portal",
+      "directApiCost": "Commercial consolidator contract only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/osm"
+    },
+    {
+      "code": "pitneybowes",
+      "name": "Pitney Bowes",
+      "region": "US",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Pitney Bowes Shipping / Tracking API",
+      "directApiCost": "Commercial ShipAccel / enterprise Pitney Bowes contract",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/pitneybowes"
+    },
+    {
+      "code": "canadapost",
+      "name": "Canada Post",
+      "region": "Canada",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "Canada Post Tracking Web Service",
+      "directApiCost": "$0 via Canada Post Developer Program (Basic auth)",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/canadapost"
+    },
+    {
+      "code": "purolator",
+      "name": "Purolator",
+      "region": "Canada",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "Purolator E-Ship Web Services (SOAP)",
+      "directApiCost": "Requires Purolator commercial account & SOAP credentials",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/purolator"
+    },
+    {
+      "code": "intelcom",
+      "name": "Intelcom",
+      "region": "Canada",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Intelcom / Dragonfly Shipper API",
+      "directApiCost": "Enterprise shipper contract only; no self-serve API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/intelcom"
+    },
+    {
+      "code": "chitchats",
+      "name": "Chit Chats",
+      "region": "Canada",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Chit Chats Shipper API",
+      "directApiCost": "Account-scoped to your own Chit Chats shipments",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/chitchats"
+    },
+    {
+      "code": "canpar",
+      "name": "Canpar Express",
+      "region": "Canada",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Canpar Express Web Services",
+      "directApiCost": "Canpar business account credentials required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/canpar"
+    },
+    {
+      "code": "loomis",
+      "name": "Loomis Express",
+      "region": "Canada",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Loomis Express Web Services",
+      "directApiCost": "Loomis Express commercial account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/loomis"
+    },
+    {
+      "code": "stallionexpress",
+      "name": "Stallion Express",
+      "region": "Canada",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Stallion Express API",
+      "directApiCost": "Merchant-account scoped",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/stallionexpress"
+    },
+    {
+      "code": "straightship",
+      "name": "Straightship",
+      "region": "Canada",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Straightship Commercial Portal",
+      "directApiCost": "Commercial shipper contract only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/straightship"
+    },
+    {
+      "code": "auspost",
+      "name": "Australia Post",
+      "region": "APAC",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "Australia Post Shipping & Tracking API",
+      "directApiCost": "Requires Australia Post Business Credit / MyPost Business approval",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/auspost"
+    },
+    {
+      "code": "sendle",
+      "name": "Sendle",
+      "region": "APAC",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "Sendle API",
+      "directApiCost": "Requires Sendle merchant account for API credentials",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/sendle"
+    },
+    {
+      "code": "couriersplease",
+      "name": "CouriersPlease",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "CouriersPlease API",
+      "directApiCost": "Australian commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/couriersplease"
+    },
+    {
+      "code": "teamglobalexpress",
+      "name": "Team Global Express",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Team Global Express (MyToll) API",
+      "directApiCost": "Commercial MyToll account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/teamglobalexpress"
+    },
+    {
+      "code": "nzpost",
+      "name": "NZ Post",
+      "region": "APAC",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "NZ Post ParcelTrack API",
+      "directApiCost": "NZ Post Developer Portal OAuth + account approval",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/nzpost"
+    },
+    {
+      "code": "dragonfly",
+      "name": "Dragonfly Australia",
+      "region": "APAC",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Dragonfly Shipping Commercial API",
+      "directApiCost": "Enterprise shipper onboarding only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dragonfly"
+    },
+    {
+      "code": "evri",
+      "name": "Evri",
+      "region": "UK",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Evri Commercial Shipper API",
+      "directApiCost": "Commercial UK retailer contract only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/evri"
+    },
+    {
+      "code": "dpduk",
+      "name": "DPD UK",
+      "region": "UK",
+      "directApiAccess": "contract_gated",
+      "directApiName": "DPD UK GeoSession API",
+      "directApiCost": "UK commercial DPD shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dpduk"
+    },
+    {
+      "code": "dpdlocal",
+      "name": "DPD Local",
+      "region": "UK",
+      "directApiAccess": "contract_gated",
+      "directApiName": "DPD Local Commercial API",
+      "directApiCost": "UK commercial DPD Local account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dpdlocal"
+    },
+    {
+      "code": "dpd",
+      "name": "DPD",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "DPD Group Country APIs",
+      "directApiCost": "Separate commercial accounts per European DPD entity",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/dpd"
+    },
+    {
+      "code": "gls",
+      "name": "GLS Group Europe",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "GLS Group Track & Trace API",
+      "directApiCost": "Commercial GLS business contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/gls"
+    },
+    {
+      "code": "postnl",
+      "name": "PostNL",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "PostNL Shipping Status API",
+      "directApiCost": "PostNL business contract + API key approval",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/postnl"
+    },
+    {
+      "code": "laposte",
+      "name": "La Poste / Colissimo",
+      "region": "Europe",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "La Poste Okapi Suivi v2 API",
+      "directApiCost": "Free developer key with strict rate limits; French commercial setup for Colissimo webhooks",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/laposte"
+    },
+    {
+      "code": "chronopost",
+      "name": "Chronopost",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Chronopost Tracking Web Service (SOAP)",
+      "directApiCost": "French Chronopost business account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/chronopost"
+    },
+    {
+      "code": "correos",
+      "name": "Correos",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Correos España Localizador API",
+      "directApiCost": "Spanish business contract for commercial API access",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/correos"
+    },
+    {
+      "code": "inpost",
+      "name": "InPost",
+      "region": "Europe",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "InPost ShipX API",
+      "directApiCost": "Free ShipX token for InPost merchants",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/inpost"
+    },
+    {
+      "code": "swisspost",
+      "name": "Swiss Post",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Swiss Post Barcode / Tracking API",
+      "directApiCost": "Swiss Post business customer contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/swisspost"
+    },
+    {
+      "code": "postnord",
+      "name": "PostNord",
+      "region": "Europe",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "PostNord Developer Track & Trace API",
+      "directApiCost": "Developer key with Nordic-only scope",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/postnord"
+    },
+    {
+      "code": "hermesde",
+      "name": "Hermes Germany",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Hermes Germany Business API",
+      "directApiCost": "German commercial Hermes contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/hermesde"
+    },
+    {
+      "code": "brt",
+      "name": "BRT (Bartolini)",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "BRT (Bartolini) Web Services",
+      "directApiCost": "Italian commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/brt"
+    },
+    {
+      "code": "posteitaliane",
+      "name": "Poste Italiane",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Poste Italiane Crono / Delivery API",
+      "directApiCost": "Italian business contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/posteitaliane"
+    },
+    {
+      "code": "bpost",
+      "name": "bpost",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "bpost Shipping Manager / Track API",
+      "directApiCost": "Belgian bpost commercial contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/bpost"
+    },
+    {
+      "code": "austrianpost",
+      "name": "Österreichische Post",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Österreichische Post PLC API",
+      "directApiCost": "Austrian business contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/austrianpost"
+    },
+    {
+      "code": "packeta",
+      "name": "Packeta",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Packeta (Zásilkovna) Merchant API",
+      "directApiCost": "Merchant-account scoped",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/packeta"
+    },
+    {
+      "code": "seur",
+      "name": "SEUR",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "SEUR Integration API",
+      "directApiCost": "Spanish commercial SEUR account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/seur"
+    },
+    {
+      "code": "ctt",
+      "name": "CTT Portugal",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "CTT Portugal / CTT Express API",
+      "directApiCost": "Iberian commercial account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/ctt"
+    },
+    {
+      "code": "nacex",
+      "name": "Nacex",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Nacex (MyNacex) Web Services",
+      "directApiCost": "Spanish/Portuguese commercial account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/nacex"
+    },
+    {
+      "code": "raben",
+      "name": "Raben",
+      "region": "Europe",
+      "directApiAccess": "contract_gated",
+      "directApiName": "myRaben EDI / API",
+      "directApiCost": "European B2B freight account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/raben"
+    },
+    {
+      "code": "yunexpress",
+      "name": "YunExpress",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "YunExpress Merchant OpenAPI",
+      "directApiCost": "Chinese commercial merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/yunexpress"
+    },
+    {
+      "code": "yanwen",
+      "name": "Yanwen",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Yanwen Logistics Merchant API",
+      "directApiCost": "Direct China merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/yanwen"
+    },
+    {
+      "code": "4px",
+      "name": "4PX",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "4PX Open Platform API",
+      "directApiCost": "4PX commercial seller account + app approval",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/4px"
+    },
+    {
+      "code": "cainiao",
+      "name": "Cainiao",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Cainiao / AliExpress Open Platform",
+      "directApiCost": "Alibaba / AliExpress developer app approval required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/cainiao"
+    },
+    {
+      "code": "cne",
+      "name": "CNE Express",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "CNE Express Merchant API",
+      "directApiCost": "Direct CNE merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/cne"
+    },
+    {
+      "code": "sunyou",
+      "name": "SunYou",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "SunYou Logistics Merchant API",
+      "directApiCost": "Direct SunYou merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/sunyou"
+    },
+    {
+      "code": "sfexpress",
+      "name": "SF Express",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "SF Express Open Platform (ODP)",
+      "directApiCost": "SF Express business account + Chinese enterprise verification",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/sfexpress"
+    },
+    {
+      "code": "wanbexpress",
+      "name": "Wanb Express",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Wanb Express Merchant API",
+      "directApiCost": "Direct Wanb shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/wanbexpress"
+    },
+    {
+      "code": "jsexpress",
+      "name": "JS Express",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "JS Express Merchant Portal",
+      "directApiCost": "Commercial shipper account only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/jsexpress"
+    },
+    {
+      "code": "asendia",
+      "name": "Asendia",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Asendia e-PAQ API",
+      "directApiCost": "Commercial Asendia shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/asendia"
+    },
+    {
+      "code": "landmark",
+      "name": "Landmark Global",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Landmark Global Mercury API",
+      "directApiCost": "Commercial bpost / Landmark Global contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/landmark"
+    },
+    {
+      "code": "apc",
+      "name": "APC Postal Logistics",
+      "region": "Cross-border",
+      "directApiAccess": "contract_gated",
+      "directApiName": "APC Postal Logistics API",
+      "directApiCost": "Commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/apc"
+    },
+    {
+      "code": "aramex",
+      "name": "Aramex",
+      "region": "MENA",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Aramex Shipping & Tracking API",
+      "directApiCost": "Requires Aramex commercial account, PIN, entity & credentials in every call",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/aramex"
+    },
+    {
+      "code": "estafeta",
+      "name": "Estafeta",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Estafeta Mexico Tracking API",
+      "directApiCost": "Mexican commercial Estafeta contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/estafeta"
+    },
+    {
+      "code": "paquetexpress",
+      "name": "Paquetexpress",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Paquetexpress Commercial Web Services",
+      "directApiCost": "Mexican commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/paquetexpress"
+    },
+    {
+      "code": "coordinadora",
+      "name": "Coordinadora",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Coordinadora Mercantil API",
+      "directApiCost": "Colombian business account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/coordinadora"
+    },
+    {
+      "code": "interrapidisimo",
+      "name": "Inter Rapidísimo",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Inter Rapidísimo Business Integration",
+      "directApiCost": "Colombian commercial contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/interrapidisimo"
+    },
+    {
+      "code": "spxbr",
+      "name": "SPX Express Brazil",
+      "region": "LATAM",
+      "directApiAccess": "no_public_api",
+      "directApiName": "SPX Express Brazil",
+      "directApiCost": "Shopee / commercial merchant integration only",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/spxbr"
+    },
+    {
+      "code": "oca",
+      "name": "OCA",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "OCA Argentina e-Pak API",
+      "directApiCost": "Argentine commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/oca"
+    },
+    {
+      "code": "andreani",
+      "name": "Andreani",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Andreani Developers API",
+      "directApiCost": "Argentine commercial Andreani contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/andreani"
+    },
+    {
+      "code": "totalexpress",
+      "name": "Total Express",
+      "region": "LATAM",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Total Express Brazil EDI / API",
+      "directApiCost": "Brazilian commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/totalexpress"
+    },
+    {
+      "code": "yamato",
+      "name": "Yamato Transport",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Yamato Transport (Kuroneko) B2 API",
+      "directApiCost": "Japanese corporate Yamato account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/yamato"
+    },
+    {
+      "code": "japanpost",
+      "name": "Japan Post",
+      "region": "APAC",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Japan Post Web Tracking",
+      "directApiCost": "No open self-serve JSON REST API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/japanpost"
+    },
+    {
+      "code": "sagawa",
+      "name": "Sagawa Express",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Sagawa Express Smart Club API",
+      "directApiCost": "Japanese corporate shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/sagawa"
+    },
+    {
+      "code": "singpost",
+      "name": "Singapore Post",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "SingPost Speedpost API",
+      "directApiCost": "Singapore commercial account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/singpost"
+    },
+    {
+      "code": "koreapost",
+      "name": "Korea Post",
+      "region": "APAC",
+      "directApiAccess": "open_shipper_only",
+      "directApiName": "Korea Post Open API (data.go.kr)",
+      "directApiCost": "Requires Korean public data portal registration",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/koreapost"
+    },
+    {
+      "code": "cjlogistics",
+      "name": "CJ Logistics",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "CJ Logistics Korea Business API",
+      "directApiCost": "Korean commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/cjlogistics"
+    },
+    {
+      "code": "ninjavan",
+      "name": "Ninja Van",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Ninja Van Shipper API",
+      "directApiCost": "Southeast Asia merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/ninjavan"
+    },
+    {
+      "code": "delhivery",
+      "name": "Delhivery",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Delhivery One Shipper API",
+      "directApiCost": "Indian commercial shipper account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/delhivery"
+    },
+    {
+      "code": "bluedart",
+      "name": "Blue Dart",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "Blue Dart TrackDart API",
+      "directApiCost": "Indian commercial Blue Dart account + license key",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/bluedart"
+    },
+    {
+      "code": "indiapost",
+      "name": "India Post",
+      "region": "APAC",
+      "directApiAccess": "no_public_api",
+      "directApiName": "India Post Web Portal",
+      "directApiCost": "No open self-serve JSON tracking API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/indiapost"
+    },
+    {
+      "code": "kex",
+      "name": "KEX Express Thailand",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "KEX Express (Kerry Express Thailand) API",
+      "directApiCost": "Thai commercial merchant account required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/kex"
+    },
+    {
+      "code": "tcat",
+      "name": "T-cat (Taiwan Pelican Express)",
+      "region": "APAC",
+      "directApiAccess": "contract_gated",
+      "directApiName": "T-cat Taiwan (黑貓宅急便) Business API",
+      "directApiCost": "Taiwanese commercial shipper contract required",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/tcat"
+    },
+    {
+      "code": "hongkongpost",
+      "name": "Hongkong Post",
+      "region": "APAC",
+      "directApiAccess": "no_public_api",
+      "directApiName": "Hongkong Post Mail Tracking",
+      "directApiCost": "No open self-serve JSON REST API",
+      "pricingUrl": "https://lastscanned.com/cheapest-tracking-api/hongkongpost"
+    }
+  ]
+}
