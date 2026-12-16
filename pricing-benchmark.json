@@ -41,8 +41,8 @@
       "monthlyUniqueShipments": 100,
       "lastscannedPlan": "Free",
       "lastscannedMonthlyUsd": 0,
-      "lastscannedUnitUsd": 0,
       "shippoStarterUsd": 2,
+      "easypostUsd": 3,
       "ship24TrackingApiUsd": 39,
       "aftershipPremiumMonthlyUsd": 118,
       "haulsenseUsd": 28
@@ -51,8 +51,8 @@
       "monthlyUniqueShipments": 1000,
       "lastscannedPlan": "Pro",
       "lastscannedMonthlyUsd": 19.99,
-      "lastscannedUnitUsd": 0.02,
       "shippoStarterUsd": 20,
+      "easypostUsd": 30,
       "ship24TrackingApiUsd": 39,
       "aftershipPremiumMonthlyUsd": 118,
       "haulsenseUsd": 280
@@ -61,8 +61,8 @@
       "monthlyUniqueShipments": 2500,
       "lastscannedPlan": "Pro",
       "lastscannedMonthlyUsd": 42.49,
-      "lastscannedUnitUsd": 0.017,
       "shippoStarterUsd": 50,
+      "easypostUsd": 75,
       "ship24TrackingApiUsd": 106.5,
       "aftershipPremiumMonthlyUsd": null,
       "haulsenseUsd": 700
@@ -71,8 +71,8 @@
       "monthlyUniqueShipments": 5000,
       "lastscannedPlan": "Pro",
       "lastscannedMonthlyUsd": 79.99,
-      "lastscannedUnitUsd": 0.016,
       "shippoStarterUsd": null,
+      "easypostUsd": 150,
       "ship24TrackingApiUsd": 219,
       "aftershipPremiumMonthlyUsd": null,
       "haulsenseUsd": 1400
@@ -81,8 +81,8 @@
       "monthlyUniqueShipments": 10000,
       "lastscannedPlan": "Growth",
       "lastscannedMonthlyUsd": 99.99,
-      "lastscannedUnitUsd": 0.01,
       "shippoStarterUsd": null,
+      "easypostUsd": 300,
       "ship24TrackingApiUsd": 444,
       "aftershipPremiumMonthlyUsd": null,
       "haulsenseUsd": 2800
@@ -91,8 +91,8 @@
       "monthlyUniqueShipments": 15000,
       "lastscannedPlan": "Growth",
       "lastscannedMonthlyUsd": 99.99,
-      "lastscannedUnitUsd": 0.0067,
       "shippoStarterUsd": null,
+      "easypostUsd": 450,
       "ship24TrackingApiUsd": 669,
       "aftershipPremiumMonthlyUsd": null,
       "haulsenseUsd": 4200
