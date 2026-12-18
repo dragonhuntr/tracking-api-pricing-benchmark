@@ -7,10 +7,17 @@ Reproducible unit-cost dataset comparing direct carrier tracking APIs against mu
 - **Live JSON feed**: https://lastscanned.com/pricing-benchmark.json
 - **Live Markdown table**: https://lastscanned.com/pricing-benchmark.md
 
+## Guides (December 2026)
+
+- [The Real Cost of USPS Tracking APIs in 2026: Official v3r2 ($599/mo Recipient Gate) vs. Multi-Carrier Aggregators](usps-tracking-api-cost-2026.md)
+- [Tracking Two-Hop Cross-Border Handoffs (YunExpress, Yanwen, 4PX, Cainiao → USPS, UniUni, SpeedX) as One Shipment](two-hop-cross-border-handoffs-2026.md)
+- [HTTP 402 Package Tracking API for AI Agents: Remote Streamable HTTP MCP Server for Claude, ChatGPT & Cursor](http-402-mcp-package-tracking-2026.md)
+
 ## Monthly Cost Comparison (1,000 to 15,000 Unique Shipments/Month)
 
 | Volume | lastscanned (free re-polls) | Shippo ($0.02 Starter) | EasyPost (USPS / other) | Ship24 Tracking API | AfterShip Premium (API) |
 |---|---:|---:|---:|---:|---:|
+| 100/mo | **$2.00** (MPP: 4×$0.50) | $2.00 | $3.00 / $2.00 | $39.00 (1k min) | $118 ($99 annual) |
 | 1,000/mo | **$19.99** (Pro) | $20.00 | $30.00 / $20.00 | $39.00 | $118 ($99 annual) |
 | 2,500/mo | **$42.49** (Pro) | $50.00 | $75.00 / $50.00 | $99.00 | $579.00 |
 | 5,000/mo | **$79.99** (Pro) | Custom | $150.00 / $100.00 | $99.00 | $579 ($479 annual) |
@@ -31,8 +38,8 @@ See `carriers.csv` and `volumes.csv` for machine-readable tables, or browse indi
 | **Amazon Logistics** (`amazon`) | US | Amazon Selling Partner API (SP-API) | Requires Amazon Seller Central account + SP-API / LWA / IAM approval | [Pricing](https://lastscanned.com/cheapest-tracking-api/amazon) |
 | **OnTrac** (`ontrac`) | US | OnTrac Shipper API | Shipper-contract gated (formerly LaserShip + OnTrac) | [Pricing](https://lastscanned.com/cheapest-tracking-api/ontrac) |
 | **UniUni** (`uniuni`) | US | UniUni Commercial Shipper API | Commercial merchant contract only; no open self-serve developer portal | [Pricing](https://lastscanned.com/cheapest-tracking-api/uniuni) |
-| **GOFO** (`gofo`) | US | GOFO Express Commercial Integration | Shipper contract only; no public self-serve API | [Pricing](https://lastscanned.com/cheapest-tracking-api/gofo) |
-| **SpeedX** (`speedx`) | US | SpeedX Merchant Integration | Commercial shipper onboarding only; no self-serve API | [Pricing](https://lastscanned.com/cheapest-tracking-api/speedx) |
+| **GOFO** (`gofo`) | US | GOFO Express Commercial Integration | Shipper contract only; commercial shipper-gated API | [Pricing](https://lastscanned.com/cheapest-tracking-api/gofo) |
+| **SpeedX** (`speedx`) | US | SpeedX Merchant Integration | Commercial shipper onboarding only; account-manager API key required | [Pricing](https://lastscanned.com/cheapest-tracking-api/speedx) |
 | **Veho** (`veho`) | US | Veho Shipper API | Enterprise DTC shipper contract required | [Pricing](https://lastscanned.com/cheapest-tracking-api/veho) |
 | **Better Trucks** (`bettertrucks`) | US | Better Trucks Shipper API | Commercial shipper account required | [Pricing](https://lastscanned.com/cheapest-tracking-api/bettertrucks) |
 | **AxleHire** (`axlehire`) | US | Jitsu (AxleHire) Shipper API | Commercial shipper account required | [Pricing](https://lastscanned.com/cheapest-tracking-api/axlehire) |
@@ -45,7 +52,7 @@ See `carriers.csv` and `volumes.csv` for machine-readable tables, or browse indi
 | **Pitney Bowes** (`pitneybowes`) | US | Pitney Bowes Shipping / Tracking API | Commercial ShipAccel / enterprise Pitney Bowes contract | [Pricing](https://lastscanned.com/cheapest-tracking-api/pitneybowes) |
 | **Canada Post** (`canadapost`) | Canada | Canada Post Tracking Web Service | $0 via Canada Post Developer Program (Basic auth) | [Pricing](https://lastscanned.com/cheapest-tracking-api/canadapost) |
 | **Purolator** (`purolator`) | Canada | Purolator E-Ship Web Services (SOAP) | Requires Purolator commercial account & SOAP credentials | [Pricing](https://lastscanned.com/cheapest-tracking-api/purolator) |
-| **Intelcom** (`intelcom`) | Canada | Intelcom / Dragonfly Shipper API | Enterprise shipper contract only; no self-serve API | [Pricing](https://lastscanned.com/cheapest-tracking-api/intelcom) |
+| **Intelcom** (`intelcom`) | Canada | Intelcom / Dragonfly Shipper API | Enterprise shipper contract only; account-manager API key required | [Pricing](https://lastscanned.com/cheapest-tracking-api/intelcom) |
 | **Chit Chats** (`chitchats`) | Canada | Chit Chats Shipper API | Account-scoped to your own Chit Chats shipments | [Pricing](https://lastscanned.com/cheapest-tracking-api/chitchats) |
 | **Canpar Express** (`canpar`) | Canada | Canpar Express Web Services | Canpar business account credentials required | [Pricing](https://lastscanned.com/cheapest-tracking-api/canpar) |
 | **Loomis Express** (`loomis`) | Canada | Loomis Express Web Services | Loomis Express commercial account required | [Pricing](https://lastscanned.com/cheapest-tracking-api/loomis) |
