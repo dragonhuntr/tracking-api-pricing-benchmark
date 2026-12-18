@@ -26,12 +26,8 @@ USPS's modern `POST https://api.usps.com/tracking/v3r2/tracking` endpoint accept
 
 ## 2. Three Hidden Cost Traps in Multi-Carrier USPS Tracking APIs
 
-If you use a third-party tracking API instead of a $599/mo USPS commercial contract, headline monthly prices can still mislead you by 5×–20× if you miss three traps:
-
-### Trap A: Request-metered re-poll inflation (20×–24×)
-A domestic USPS Ground Advantage parcel typically spends 4–6 days in transit. Checking status 4 times a day = **~24 lookups per parcel**.
-- On **request-metered APIs** (e.g., C2W on RapidAPI, or polling against WhereParcel's monthly request cap), 1,000 USPS packages polled 24 times consumes **24,000 requests/month**, pushing you into much higher tiers or triggering hard quota stops.
-- On **per-unique-number plans** with free re-polls (like `lastscanned` Pro/Growth), polling the same USPS barcode 24 times—or watching it automatically via webhooks—still counts as **1 unique shipment**.
+### Trap A: Per-request billing multiplies your bill ~24×
+A domestic USPS parcel spends 4–6 days in transit and gets polled 16–24 times. On per-request plans, 1,000 shipments polled 24 times consumes 24,000 API calls. On **per-unique-number plans** with free re-polls (like `lastscanned` Pro/Growth), polling the same USPS barcode 24 times—or watching it automatically via webhooks—still counts as **1 unique shipment**.
 
 ### Trap B: 17TRACK's USPS Mailer ID gate (`-18010020`) & real-time blocks
 17TRACK ended its renewing monthly free tier on January 7, 2026 (new accounts receive a one-time 200-number trial), enforces a 6-digit USPS Mailer ID parameter (`-18010020`) on USPS shipments, blocks USPS on `getRealTimeTrackInfo`, and charges 10× quota for real-time lookups on carriers it does allow.
@@ -43,21 +39,21 @@ High-volume US shippers using **OSM Worldwide** or **Pitney Bowes** print `92…
 
 ## 3. Exact Monthly Unit Costs (1,000 to 15,000 USPS Shipments/Month)
 
-Every figure below is computed from published pricing (AfterShip, Ship24, EasyPost, Shippo verified November 21, 2026; WhereParcel and lastscanned verified December 15, 2026):
+Every figure below is computed from published pricing (rechecked **December 18, 2026**):
 
-| Monthly USPS Volume | **lastscanned** (free re-polls & webhooks) | Shippo ($0.02 Starter) | EasyPost ($0.03) | Ship24 (Tracking API) | WhereParcel (request-metered) | AfterShip (Premium API) |
-|---|---:|---:|---:|---:|---:|---:|
-| **1,000 / mo** | **$19.99** (Pro) | $20.00 | $30.00 | $39.00 | $0 (1k reqs) / $99 polling* | $118 ($99 annual) |
-| **2,500 / mo** | **$42.49** (Pro) | $50.00 | $75.00 | $106.50 | $49 (push) / $650 polling* | Higher Premium tier |
-| **5,000 / mo** | **$79.99** (Pro) | Custom | $150.00 | $219.00 | $49 (push) / $650 polling* | Custom (>5k) |
-| **10,000 / mo** | **$99.99** (Growth) | Custom | $300.00 | $444.00* | $49 (push) / $650 polling* | Custom |
-| **15,000 / mo** | **$99.99** (Growth) | Custom | $450.00 | $669.00* | $99 (push) / $650 polling* | Custom |
+| Monthly USPS Volume | **lastscanned** (free re-polls & webhooks) | Shippo ($0.02 Starter) | EasyPost ($0.03 USPS standalone) | Ship24 (Tracking API) | AfterShip (Premium API) |
+|---|---:|---:|---:|---:|---:|
+| **1,000 / mo** | **$19.99** (Pro) | $20.00 | $30.00 | $39.00 | $118 ($99 annual) |
+| **2,500 / mo** | **$42.49** (Pro) | $50.00 | $75.00 | $99.00 | $579 |
+| **5,000 / mo** | **$79.99** (Pro) | Custom | $150.00 | $99.00 | $579 ($479 annual) |
+| **10,000 / mo** | **$99.99** (Growth) | Custom | $300.00 | $249.00 | Custom (>5k) |
+| **15,000 / mo** | **$99.99** (Growth) | Custom | $450.00 | $349.00 | Custom (>5k) |
 
-**Key footnotes (kept honest):**
-- **lastscanned** Pro Annual is **$199.99/yr ($16.67/mo)** for 12,000 unique numbers. Free tier is 5 numbers/day + 1 keyless lookup/day, and keyless HTTP 402 Stripe MPP costs **$0.50 for 25 numbers ($0.02 each)** with no account. Growth ($99.99/mo for 15,000, $0.014/extra) beats Pro starting at 6,334 unique numbers/month.
-- **EasyPost** includes free trackers for labels purchased through EasyPost; standalone Advanced Tracking is $0.03/shipment ($30 at 1k, $450 at 15k).
-- **WhereParcel** bills per uncached lookup or push registration and stops requests at the monthly cap (`*` polling assumes 24 live polls/parcel; push-registration-only uses 1 request/parcel).
-- **AfterShip** does not include API or webhooks on Essentials ($59/mo); API access starts on Tracking Premium ($118/mo monthly, $99/mo billed annually).
+**Key footnotes:**
+- **lastscanned** Pro Annual is **$199.99/yr ($16.67/mo)** for 12,000 unique numbers. Free tier is 3 numbers/day + 1 keyless lookup/day, and keyless HTTP 402 Stripe MPP costs **$0.50 for 25 numbers ($0.02 each)** with no account. Growth ($99.99/mo for 15,000, $0.014/extra) beats Pro starting at 6,334 unique numbers/month.
+- **EasyPost** includes free trackers for labels purchased through EasyPost; standalone Tracking API is $0.03/USPS shipment ($0.02 non-USPS).
+- **Ship24** uses published Per-Shipment Tracking API tiers ($39/1k, $99/5k, $349/25k, $599/50k; free 10/mo).
+- **AfterShip** does not include API or webhooks on Essentials ($59/mo); API access starts on Tracking Premium ($118/mo monthly or $99/mo annual for 1k; $239/mo for 2k; $579/mo or $479/mo annual for 5k).
 
 ---
 
@@ -66,7 +62,7 @@ Every figure below is computed from published pricing (AfterShip, Ship24, EasyPo
 - **Shipping your own USPS labels via EasyPost/Shippo?** Use the bundled free trackers you already get with your labels.
 - **Shipping your own USPS labels with your own MID and only need USPS polling?** Direct USPS Tracking API v3r2 is $0 once you wire OAuth 2.0.
 - **Need branded consumer tracking pages + SMS/email marketing?** AfterShip or Ship24 All-in-One.
-- **Building a SaaS app, marketplace, 3PL tool, Shopify backend, or AI agent that needs USPS + 1,082 other carriers with zero USPS MID/OAuth, free re-polls, signed webhooks, and the lowest published cost from 1,000 to 15,000+ shipments/month?** `lastscanned` starts at $0 Free (5/day), $19.99/mo Pro, and $99.99/mo Growth ($0.0067/shipment at 15k).
+- **Building a SaaS app, marketplace, 3PL tool, Shopify backend, or AI agent that needs USPS + 1,086 other carriers with zero USPS MID/OAuth, free re-polls, signed webhooks, and the lowest published cost among 1,000+ carrier APIs from 1,000 to 50,000 shipments/month?** `lastscanned` starts at $0 Free (3/day), $19.99/mo Pro, and $99.99/mo Growth ($0.0067/shipment at 15k).
 
 ---
 
@@ -88,7 +84,7 @@ curl -X POST "https://api.lastscanned.com/v1/watches" \
   -d '{"trackingNumber": "9400111899223197428490", "metadata": {"orderId": "ORD-1042"}}'
 ```
 
-Full live interactive calculator, machine-readable JSON dataset, and 90 per-carrier breakdowns (UPS, FedEx, DHL, UniUni, OnTrac, Canada Post, Evri, YunExpress, and more):
+Full live interactive calculator, machine-readable JSON dataset, and 96 per-carrier breakdowns:
 - Interactive USPS breakdown: https://lastscanned.com/cheapest-tracking-api/usps
-- All 90 carrier breakdowns: https://lastscanned.com/cheapest-tracking-api
+- All 96 carrier breakdowns: https://lastscanned.com/cheapest-tracking-api
 - Machine-readable JSON dataset: https://lastscanned.com/pricing-benchmark.json

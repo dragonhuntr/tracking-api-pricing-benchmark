@@ -1,7 +1,7 @@
-monthly_unique_shipments,lastscanned_plan,lastscanned_monthly_usd,shippo_starter_usd,easypost_003_usd,ship24_tracking_api_usd,aftership_premium_monthly_usd,haulsense_usd
-100,Free,0.00,2.00,3.00,39.00,118.00,28.00
-1000,Pro,19.99,20.00,30.00,39.00,118.00,280.00
-2500,Pro,42.49,50.00,75.00,106.50,custom,700.00
-5000,Pro,79.99,custom,150.00,219.00,custom,1400.00
-10000,Growth,99.99,custom,300.00,444.00,custom,2800.00
-15000,Growth,99.99,custom,450.00,669.00,custom,4200.00
+monthly_unique_shipments,lastscanned_plan,lastscanned_monthly_usd,shippo_starter_usd,easypost_usps_standalone_usd,easypost_non_usps_standalone_usd,ship24_tracking_api_usd,aftership_premium_monthly_usd,haulsense_usd
+100,Pro,19.99,2.00,3.00,2.00,39.00,118.00,20.00
+1000,Pro,19.99,20.00,30.00,20.00,39.00,118.00,200.00
+2500,Pro,42.49,50.00,75.00,50.00,99.00,579.00,500.00
+5000,Pro,79.99,custom,150.00,100.00,99.00,579.00,1000.00
+10000,Growth,99.99,custom,300.00,200.00,249.00,custom,2000.00
+15000,Growth,99.99,custom,450.00,300.00,349.00,custom,3000.00

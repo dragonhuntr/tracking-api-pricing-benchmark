@@ -33,6 +33,7 @@ couriersplease,CouriersPlease,APAC,contract_gated,CouriersPlease API,Australian 
 teamglobalexpress,Team Global Express,APAC,contract_gated,Team Global Express (MyToll) API,Commercial MyToll account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/teamglobalexpress
 nzpost,NZ Post,APAC,open_shipper_only,NZ Post ParcelTrack API,NZ Post Developer Portal OAuth + account approval,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/nzpost
 dragonfly,Dragonfly Australia,APAC,no_public_api,Dragonfly Shipping Commercial API,Enterprise shipper onboarding only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dragonfly
+royalmail,Royal Mail,UK,open_shipper_only,Royal Mail Tracking API v2,Requires approved Royal Mail business account and Developer Portal subscription,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/royalmail
 evri,Evri,UK,no_public_api,Evri Commercial Shipper API,Commercial UK retailer contract only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/evri
 dpduk,DPD UK,UK,contract_gated,DPD UK GeoSession API,UK commercial DPD shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dpduk
 dpdlocal,DPD Local,UK,contract_gated,DPD Local Commercial API,UK commercial DPD Local account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/dpdlocal
@@ -89,3 +90,8 @@ indiapost,India Post,APAC,no_public_api,India Post Web Portal,No open self-serve
 kex,KEX Express Thailand,APAC,contract_gated,KEX Express (Kerry Express Thailand) API,Thai commercial merchant account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/kex
 tcat,T-cat (Taiwan Pelican Express),APAC,contract_gated,T-cat Taiwan (黑貓宅急便) Business API,Taiwanese commercial shipper contract required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/tcat
 hongkongpost,Hongkong Post,APAC,no_public_api,Hongkong Post Mail Tracking,No open self-serve JSON REST API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/hongkongpost
+chinapost,China Post,Cross-border,no_public_api,China Post / EMS Web Portal,No open self-serve English JSON REST API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/chinapost
+meest,Meest,Cross-border,contract_gated,Meest Group Merchant API,Commercial Meest shipper account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/meest
+acscourier,ACS Courier,Europe,contract_gated,ACS Courier Web Services,Greek/Cypriot commercial ACS account required,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/acscourier
+spxvn,SPX Express Vietnam,APAC,no_public_api,SPX Express Vietnam,Shopee / commercial merchant integration only,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/spxvn
+swiftx,SwiftX Express,US,no_public_api,SwiftX Express (Cainiao US last-mile),No public self-serve developer API,19.99,99.99,https://lastscanned.com/cheapest-tracking-api/swiftx
